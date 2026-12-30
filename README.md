@@ -5,7 +5,9 @@
 
 Product Manager at **Startise**, in Dhaka. Startise is the company behind WPDeveloper, Storeware and xCloud.
 
-I bring AI and MCP into WordPress and Shopify products used by 8M+ people in 180+ countries. Six years across product and support, and building for the web since 2014. Three products taken from zero to live: BetterShield, which I lead, ThinkRank, with the team, and StoreFAQ. Across the rest of the portfolio: discovery, competitor analysis, PRDs and roadmaps, through release testing and what happens to a product once it is actually out there.
+Building WordPress sites since 2014. Six years across product and support. Product Manager on WordPress and Shopify products used by 8M+ people.
+
+Three products taken from zero to live: BetterShield, which I lead, ThinkRank, with the team, and StoreFAQ. StoreSEO's roadmap, collaboratively planned, for 30,000+ merchants. Across the rest of the portfolio: discovery, competitor analysis, PRDs and roadmaps, through release testing and what happens to a product once it is actually out there. I bring AI and MCP into these products, five of them so far.
 
 ### AI and MCP
 
