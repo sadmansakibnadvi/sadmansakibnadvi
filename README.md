@@ -23,7 +23,7 @@ Five of these products let an AI assistant work inside them over MCP. Each one h
 
 |  |  |
 | :-- | :-- |
-| **BetterShield** | Security plugin I lead from 0 to 1. A free 76-check audit, and every fix it applies can be undone. |
+| **BetterShield** | Security plugin I lead from 0 to 1. A free 78-check audit, and every fix it applies can be undone. |
 | **ThinkRank** | SEO built for AI search, with an MCP server built in, so an agent can do the work rather than just describe it. Shipped from scratch with the team. 20,000+ active installs, rated 4.9. |
 | **Essential Addons for Elementor** | The largest elements library for Elementor. 2M+ users, 3,900+ five-star reviews. |
 | **Templately** | Templates and cloud workspace for WordPress. 350K+ creators. |
